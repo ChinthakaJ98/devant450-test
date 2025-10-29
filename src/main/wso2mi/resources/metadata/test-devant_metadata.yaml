@@ -1,0 +1,10 @@
+---
+key: "test-devant-1.0.0"
+name : "test-devant"
+displayName : "test-devant"
+description: "test-devant"
+version: "1.0.0"
+serviceUrl: "https://{MI_HOST}:{MI_PORT}/test-devant"
+definitionType: "OAS3"
+securityType: "BASIC"
+mutualSSLEnabled: false
